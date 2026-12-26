@@ -1,5 +1,11 @@
 # ISEA Phase 3 Networking Internship Projects
 
+**Student Name:** Rashmirekha Kurmi  
+**Roll Number:** CS-BTC24-30  
+**Institute:** Tezpur University
+
+> Some included reports list the roll number as `CS-BTC24-23`; verify the correct roll number before submission.
+
 This repository contains eight networking assignments. Each assignment is kept in its own folder; build and run each program from that folder because the programs write logs, CSV files, and other output files relative to the current directory.
 
 ## Student details
@@ -8,7 +14,7 @@ The reports identify the student as **Rashmirekha Kurmi**, **Tezpur University**
 
 | Assignment | Roll number written in the report |
 | --- | --- |
-| 1. UDP Communication | No report is included |
+| 1. UDP Communication | No report included |
 | 2. TCP Connection Performance Analysis | CS-BTC24-30 |
 | 3. Raw Socket Packet Analysis | CS-BTC24-23 |
 | 4. Multi-Client Chat Server using TCP | CS-BTC24-23 |
