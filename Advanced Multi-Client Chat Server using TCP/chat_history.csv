@@ -1,0 +1,15 @@
+timestamp,sender,receiver,message_type,message
+2026-09-08 16:20:28,SERVER,ALL,join,"*** rashmi has joined the chat ***
+"
+2026-09-08 16:20:42,SERVER,ALL,join,"*** shahrin has joined the chat ***
+"
+2026-09-08 16:21:09,SERVER,ALL,join,"*** riya has joined the chat ***
+"
+2026-09-08 16:21:48,rashmi,ALL,broadcast,"hi"
+2026-09-08 16:21:52,riya,ALL,broadcast,"hellow"
+2026-09-08 16:21:57,shahrin,ALL,broadcast,"how are you"
+2026-09-08 16:23:11,rashmi,riya,private,"hello riya"
+2026-09-08 16:23:29,shahrin,rashmi,private,"ki kori asa"
+2026-09-08 16:23:58,riya,ALL,broadcast,"exit"
+2026-09-08 16:24:01,rashmi,ALL,broadcast,"exit"
+2026-09-08 16:24:05,shahrin,ALL,broadcast,"exit"
